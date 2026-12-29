@@ -14,7 +14,7 @@ submitted report or paper, plus any slides or supporting files.
 | UGFH 1000 | A Dialogue with Humanity | in class essay & term paper |
 | ESTR | Engineering Elite Stream | activity report/term |
 | GEUC 2211 | Social Work | Reflective Essay & Group pre (not included) |
-| ELTU 2018 | English for Engineers II | techincal presentation & group project |
+| ELTU 2014 | English for Engineers II | techincal presentation & group project |
 | UGEA 2100 | Outline of Chinese Culture | reading report |
 
 ## Formats
