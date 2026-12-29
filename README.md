@@ -12,7 +12,7 @@ submitted report or paper, plus any slides or supporting files.
 | GEUC 1111 | University Life and Learning | term paper |
 | UGFN 1000 | A Dialogue with Nature | reflective journal & term paper |
 | UGFH 1000 | A Dialogue with Humanity | in class essay & term paper |
-| ESTR | Engineering Elite Stream | Activity report/term |
+| ESTR | Engineering Elite Stream | activity report/term |
 | ELTU 2018 | English for Engineers II | techincal presentation & group project |
 | UGEA 2100 | Outline of Chinese Culture | reading report |
 
@@ -22,7 +22,7 @@ Files are stored as originally submitted (PDF, DOCX, PPTX, etc.).
 
 ## Notes
 
-- These are student works; please do not reuse or redistribute without
+- These are student works and have been submitted to veriguide; please do not reuse or redistribute without
   permission.
 - Content reflects coursework at the time of writing and may not be
   current.
